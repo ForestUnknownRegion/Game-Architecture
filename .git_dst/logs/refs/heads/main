@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 05e256d7a5d52c33aa4fcef63053da82e0fbac06 ForestUnknownRegion <amirulmukhriz19@gmail.com> 1797401818 +0800	clone: from https://github.com/ForestUnknownRegion/Game-Architecture.git
+05e256d7a5d52c33aa4fcef63053da82e0fbac06 05e45d1841c42cdb1ad558129a647807b79d2916 ForestUnknownRegion <amirulmukhriz19@gmail.com> 1797401937 +0800	commit: Setup
+05e45d1841c42cdb1ad558129a647807b79d2916 77a26cafd6fca9a6e17bdb2bda173ed597ed3fc9 ForestUnknownRegion <amirulmukhriz19@gmail.com> 1797404345 +0800	pull --ff --recurse-submodules --progress -- origin: Fast-forward
+77a26cafd6fca9a6e17bdb2bda173ed597ed3fc9 fdf673eba47ea2dbdbefedcfb3b58f160a58e762 ForestUnknownRegion <amirulmukhriz19@gmail.com> 1797404698 +0800	pull: fast-forward
+fdf673eba47ea2dbdbefedcfb3b58f160a58e762 a01fcd6a51a57ae4f7de3e4e763b6cd952ea18fb ForestUnknownRegion <amirulmukhriz19@gmail.com> 1797404841 +0800	pull: fast-forward
+a01fcd6a51a57ae4f7de3e4e763b6cd952ea18fb f32ff8755bc73fefcac608d1499d96c4953283e3 ForestUnknownRegion <amirulmukhriz19@gmail.com> 1797405149 +0800	commit (merge): Merge branch 'Character'

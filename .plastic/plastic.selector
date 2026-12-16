@@ -1,3 +1,3 @@
-repository "Game Architecture- Island Energy/Game Architecture- Island Energy@18968524630226@cloud"
+rep "Game Architecture- Island Energy/Game Architecture- Island Energy@18968524630226@cloud"
   path "/"
-    smartbranch "/main/Artist" changeset "6"             
+    smartbranch "/main/Artist"
